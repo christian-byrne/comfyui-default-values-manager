@@ -1,8 +1,8 @@
 import { app } from "../../scripts/app.js";
-import { $el } from "../../scripts/ui.js";
 import { EXTENSION_KEY, TARGETED_WIDGET_TYPES } from "./constants.js";
 import { DefaultSettingsDialog } from "./settings-dialog.js";
 import { WidgetRecordBuilder } from "./widget-builder.js";
+const { $el } = window.comfyAPI.ui;
 
 export class DefaultValuesManager {
   constructor() {

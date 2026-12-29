@@ -1,7 +1,7 @@
 import { app } from "../../scripts/app.js";
-import { $el } from "../../scripts/ui.js";
 import { MOD_KEYS } from "./constants.js";
 import { DefaultValuesManager } from "./defaults-manager.js";
+const { $el } = window.comfyAPI.ui;
 
 const defaultsManager = new DefaultValuesManager();
 let modifierKeyDown = false;
