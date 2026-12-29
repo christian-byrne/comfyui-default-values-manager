@@ -1,5 +1,5 @@
-import { $el } from "../../scripts/ui.js";
-import { ComfyDialog } from "../../scripts/ui/dialog.js";
+const { $el } = window.comfyAPI.ui;
+const { ComfyDialog } = window.comfyAPI.dialog;
 
 export class DefaultSettingsDialog extends ComfyDialog {
   constructor(extension) {
